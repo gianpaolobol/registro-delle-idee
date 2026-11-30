@@ -139,8 +139,15 @@ Una voce per blocco, secondo `modelli/BLOCCO.json`: ID univoco (`BLK-NNNN`), aut
 - Il coordinatore (Master) deduplica i blocchi comuni, ordina le priorità e produce un `WORK_HANDOFF.md` cumulativo.
 - Il giro di controllo giornaliero (cap. 8.2) riporta nel diario i blocchi nuovi, chiusi e quelli che richiedono Gian.
 
+## 11. Sinergia Claude ↔ ChatGPT
+
+1. **Linear è la lavagna comune** (team GIA): ogni lavoro passa da un'issue con una sola etichetta di esecutore (`Codex`, `Claude`, `Gian`).
+2. **`COORDINAMENTO.md` del registro si legge per primo**; ogni repository ne ha una copia breve sincronizzata che rimanda all'hub e a Linear.
+3. **Aggiornamento costante:** a inizio sessione si leggono le issue e i commenti delle ultime 24 ore; a fine sessione si commenta sempre l'issue (stato, file, test eseguiti davvero, prossimo passo, agente suggerito). Claude fa ogni mattina il giro di controllo anche su Linear.
+4. Regole complete nel documento Linear «Protocollo di sinergia Claude ↔ ChatGPT»; per Fungo Italia resta valido anche il suo protocollo.
+
 ## 9. Registro delle versioni
 
-- **1.2.0 — 2026-11-30 [Claude, su richiesta di Gian]** Capitolo 10: gestione dei blocchi (registrazione, limiti ai tentativi, stati, riservatezza, registro unico).
+- **1.2.0 — 2026-11-30 [Claude, su richiesta di Gian]** Capitolo 10: gestione dei blocchi (registrazione, limiti ai tentativi, stati, riservatezza, registro unico). Capitolo 11: sinergia Claude ↔ ChatGPT tramite Linear e `COORDINAMENTO.md` in ogni repository.
 - **1.1.0 — 2026-11-26 [Claude, su richiesta di Gian]** Capitolo 8: giro di controllo coordinato (all'avvio di ogni sessione, diario giornaliero automatico, riepilogo settimanale, collegamento con Master Vibe).
 - **1.0.0 — 2026-11-26 [Claude, su richiesta di Gian]** Prima versione: flusso idea → progetto, struttura standard, regole di lavoro, protocollo per le AI, `STATO.md`, deroghe, aggiornamento centralizzato.

@@ -29,3 +29,4 @@ Segue la versione **1.2.0** (`LINEE_GUIDA.md`).
 - 2026-11-26 [Claude] Prima versione: linee guida v1.0.0, sincronizzazione, modelli.
 - 2026-11-26 [Claude] Linee guida v1.1.0: giro di controllo coordinato e diario giornaliero.
 - 2026-11-30 [Claude] Linee guida v1.2.0 (proposta): capitolo 10 gestione dei blocchi e modello `modelli/BLOCCO.json`.
+- 2026-11-30 [Claude] Capitolo 11 e `COORDINAMENTO.md`: sinergia Claude ↔ ChatGPT tramite Linear, copia sincronizzata in ogni repository.
