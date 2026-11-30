@@ -1,5 +1,5 @@
-<!-- linee-guida-versione: 1.1.0 -->
-# Linee guida dei progetti di Gian Paolo Franceschini — v1.1.0
+<!-- linee-guida-versione: 1.2.0 -->
+# Linee guida dei progetti di Gian Paolo Franceschini — v1.2.0
 
 > **Questo è il primo documento da leggere** in qualsiasi repository di Gian, per persone e per AI (ChatGPT/Codex, Claude, Gemini, Copilot e qualsiasi altro agente).
 > L'originale vive in `gianpaolobol/registro-delle-idee/LINEE_GUIDA.md`. Nei singoli repository c'è una **copia sincronizzata automaticamente**: non modificarla lì, perché verrebbe sovrascritta. Le modifiche si fanno solo nell'originale.
@@ -119,7 +119,35 @@ Il diario della domenica riassume la settimana: componenti da estrarre in una li
 ### 8.4 Collegamento con Master Vibe
 Ogni giorno il giro aggiorna anche `Master-Vibe/02_WEEKLY_DIGEST/`: quali competenze sono state usate e quali argomenti del piano di studio diventano utili per il lavoro in corso. **Master Vibe è pubblico**: lì si scrivono solo argomenti e competenze, mai nomi di repository privati, codice proprietario o dati personali.
 
+## 10. Gestione dei blocchi (Blocker Management Protocol)
+
+Ogni impedimento che ferma un'automazione o un agente si **registra**, non si ripete all'infinito.
+
+### 10.1 Cosa registrare
+Una voce per blocco, secondo `modelli/BLOCCO.json`: ID univoco (`BLK-NNNN`), automazione, famiglia, progetto, repository e branch, data di rilevamento, priorità P0–P3, errore originale (testuale), ambiente interessato, evidenze riproducibili, attività impedite, tentativi già eseguiti, dipendenze, soluzione proposta, responsabile, necessità di intervento di Gian, stato e criteri di chiusura.
+
+### 10.2 Regole
+1. **Riproduci prima di registrare**; distingui guasto reale da restrizione voluta della piattaforma (es. dominio non consentito, permesso negato). Le restrizioni non si aggirano: si documentano e si chiede l'autorizzazione.
+2. **Massimo due tentativi identici**; poi la voce passa a `circoscritto` o `in attesa di Gian`.
+3. **Durante un blocco prosegui** tutte le attività indipendenti ancora eseguibili.
+4. **Stati:** `aperto` → `in corso` → `circoscritto` (causa nota, alternativa verificata o richiesta puntuale a Gian) → `risolto` (verificato **nell'ambiente destinatario**, non solo nella sessione di lavoro).
+5. **Mai credenziali, dati personali o nomi di repository privati** nel registro finché il repository che lo ospita è pubblico.
+6. Prima di chiamare le API GitHub su un repository, l'agente lo aggancia alla sessione (es. `add_repo` per Claude); un 403 "access not enabled" non è un guasto.
+
+### 10.3 Dove vive
+- Registro unico: `registro-delle-idee/blocchi/BLOCKER_REGISTER.json` con la vista `BLOCKER_REGISTER.md`, **solo con il repository privato**. Nessun registro concorrente nei singoli progetti: lì si cita l'ID.
+- Il coordinatore (Master) deduplica i blocchi comuni, ordina le priorità e produce un `WORK_HANDOFF.md` cumulativo.
+- Il giro di controllo giornaliero (cap. 8.2) riporta nel diario i blocchi nuovi, chiusi e quelli che richiedono Gian.
+
+## 11. Sinergia Claude ↔ ChatGPT
+
+1. **Linear è la lavagna comune** (team GIA): ogni lavoro passa da un'issue con una sola etichetta di esecutore (`Codex`, `Claude`, `Gian`).
+2. **`COORDINAMENTO.md` del registro si legge per primo**; ogni repository ne ha una copia breve sincronizzata che rimanda all'hub e a Linear.
+3. **Aggiornamento costante:** a inizio sessione si leggono le issue e i commenti delle ultime 24 ore; a fine sessione si commenta sempre l'issue (stato, file, test eseguiti davvero, prossimo passo, agente suggerito). Claude fa ogni mattina il giro di controllo anche su Linear.
+4. Regole complete nel documento Linear «Protocollo di sinergia Claude ↔ ChatGPT»; per Fungo Italia resta valido anche il suo protocollo.
+
 ## 9. Registro delle versioni
 
+- **1.2.0 — 2026-11-30 [Claude, su richiesta di Gian]** Capitolo 10: gestione dei blocchi (registrazione, limiti ai tentativi, stati, riservatezza, registro unico). Capitolo 11: sinergia Claude ↔ ChatGPT tramite Linear e `COORDINAMENTO.md` in ogni repository.
 - **1.1.0 — 2026-11-26 [Claude, su richiesta di Gian]** Capitolo 8: giro di controllo coordinato (all'avvio di ogni sessione, diario giornaliero automatico, riepilogo settimanale, collegamento con Master Vibe).
 - **1.0.0 — 2026-11-26 [Claude, su richiesta di Gian]** Prima versione: flusso idea → progetto, struttura standard, regole di lavoro, protocollo per le AI, `STATO.md`, deroghe, aggiornamento centralizzato.

@@ -9,4 +9,5 @@ Questo repository fa parte della piattaforma di Gian Paolo Franceschini.
 3. **Questo file si aggiunge, non si riscrive:** nuova sezione `## [Firma] Titolo — AAAA-MM-GG`; per superarne una scrivi una `Rettifica`.
 4. **Aggiorna `STATO.md`** nella stessa pull request del lavoro.
 5. **Deroghe** alle linee guida: solo Gian, in una sezione `## [Gian] Deroghe alle linee guida` di questo file.
+6. **Sinergia Claude ↔ ChatGPT:** prima di modificare leggi `COORDINAMENTO.md` e le issue Linear di questo repository; a fine sessione commenta sempre l'issue (stato, file, test, prossimo passo).
 <!-- fine-protocollo-comune -->
