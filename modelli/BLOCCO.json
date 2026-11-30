@@ -1,0 +1,21 @@
+{
+  "id": "BLK-0000",
+  "automazione": "",
+  "famiglia": "",
+  "progetto": "",
+  "repository": "",
+  "branch": "",
+  "rilevato": "AAAA-MM-GG",
+  "priorita": "P0 | P1 | P2 | P3",
+  "errore_originale": "",
+  "ambiente": "",
+  "evidenze": [],
+  "attivita_impedite": [],
+  "tentativi": [],
+  "dipendenze": [],
+  "soluzione_proposta": "",
+  "responsabile": "",
+  "intervento_titolare": false,
+  "stato": "aperto | in corso | circoscritto | risolto",
+  "criteri_chiusura": ""
+}
