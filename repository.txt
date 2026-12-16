@@ -19,3 +19,4 @@ mpe-claude
 mpe-autopilot-core
 mpe-autopilot-controller
 digita
+Socialize
