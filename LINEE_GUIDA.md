@@ -1,5 +1,5 @@
-<!-- linee-guida-versione: 1.1.0 -->
-# Linee guida dei progetti di Gian Paolo Franceschini — v1.1.0
+<!-- linee-guida-versione: 1.3.0 -->
+# Linee guida dei progetti di Gian Paolo Franceschini — v1.3.0
 
 > **Questo è il primo documento da leggere** in qualsiasi repository di Gian, per persone e per AI (ChatGPT/Codex, Claude, Gemini, Copilot e qualsiasi altro agente).
 > L'originale vive in `gianpaolobol/registro-delle-idee/LINEE_GUIDA.md`. Nei singoli repository c'è una **copia sincronizzata automaticamente**: non modificarla lì, perché verrebbe sovrascritta. Le modifiche si fanno solo nell'originale.
@@ -119,7 +119,19 @@ Il diario della domenica riassume la settimana: componenti da estrarre in una li
 ### 8.4 Collegamento con Master Vibe
 Ogni giorno il giro aggiorna anche `Master-Vibe/02_WEEKLY_DIGEST/`: quali competenze sono state usate e quali argomenti del piano di studio diventano utili per il lavoro in corso. **Master Vibe è pubblico**: lì si scrivono solo argomenti e competenze, mai nomi di repository privati, codice proprietario o dati personali.
 
+## 12. Assimilare, non dipendere
+
+Direttiva di Gian (17/12/2026): le app e le skill sono **proprie**. Da app, skill, plugin e metodi esistenti, specie open source, si prendono **idee, metodi e procedimenti**, che si riscrivono da capo, adattati e migliorati, e si integrano con ciò che esiste già nei repository di Gian.
+
+1. **Niente dipendenze esterne** che vedano o usino i dati di Gian, che possano diventare a pagamento o che si possano spegnere al posto nostro.
+2. **Procedimento e licenze** in `registro-delle-idee/ASSIMILARE.md`: trovare, controllare cosa esiste già in casa, schedare (`modelli/RIFERIMENTO.md`), leggere senza eseguire, verificare le affermazioni, decidere, riscrivere con test, registrare.
+3. **Contenuti altrui** (testi, video, immagini) e marchi non si copiano mai: se ne studia la forma. Dati solo da API ufficiali o forniti da Gian.
+4. **Eccezione:** protocolli crittografici, librerie di sicurezza e formati complessi si usano come componente fissato a una versione, in un fork di Gian aggiornato in modo controllato.
+5. Nel commit: `ispirato a: <fonte>@<versione>`; se si copia codice con licenza permissiva, `origine:` e licenza originale nel repository.
+
 ## 9. Registro delle versioni
+
+- **1.3.0 — 2026-12-17 [Claude, su direttiva di Gian]** Capitolo 12: assimilare, non dipendere (metodo in `ASSIMILARE.md`, scheda `modelli/RIFERIMENTO.md`). I capitoli 10 e 11 sono quelli proposti nelle PR #4 e #5.
 
 - **1.1.0 — 2026-11-26 [Claude, su richiesta di Gian]** Capitolo 8: giro di controllo coordinato (all'avvio di ogni sessione, diario giornaliero automatico, riepilogo settimanale, collegamento con Master Vibe).
 - **1.0.0 — 2026-11-26 [Claude, su richiesta di Gian]** Prima versione: flusso idea → progetto, struttura standard, regole di lavoro, protocollo per le AI, `STATO.md`, deroghe, aggiornamento centralizzato.
